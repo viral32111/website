@@ -7,15 +7,17 @@
 ![GitHub release downloads](https://img.shields.io/github/downloads/viral32111/website/total?label=Downloads)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/viral32111/website?label=Commits)
 
-This is the [source code](/layouts/_default/), [pages](/content/), and [web-server configuration](/nginx.conf) behind [my personal website](https://viral32111.com).
+This is the [source code](/layouts/_default/), [page content](/content/), and [web server configuration](/nginx/) behind [my personal website](https://viral32111.com).
 
 ## 📡 Technologies
 
-This website does not use any modern JavaScript-based web frameworks. It is a pure statically generated site from Markdown pages using [Hugo](https://gohugo.io/).
+This website is statically generated from Markdown pages using [Hugo](https://gohugo.io/).
+
+Code block syntax highlighting is achieved with [the Highlight.js library](https://highlightjs.org), though this is optional to be compliant with browsers disabling JavaScript.
 
 ## 🚀 Scans
 
-To ensure best practices and modern web standards are met, the website is continually scanned using the services below.
+To ensure best practices and modern web standards are met, the website is periodically scanned using the services below.
 
 * [Mozilla Observatory](https://observatory.mozilla.org/analyze/viral32111.com)
 * [Hardenize](https://www.hardenize.com/report/viral32111.com)
@@ -27,13 +29,26 @@ To ensure best practices and modern web standards are met, the website is contin
 
 ## 📥 Usage
 
-Deploy [the pre-made Docker image](https://github.com/viral32111/website/pkgs/container/website) via `docker run -p 80:80 ghcr.io/viral32111/website:hugo`.
+Deploy [the pre-made Docker image](https://github.com/viral32111/website/pkgs/container/website) by running:
+
+```bash
+docker container run \
+	--name viral32111_com \
+	--publish published=127.0.0.1:80,target=80,protocol=tcp \
+	--publish published=127.0.0.1:443,target=443,protocol=tcp \
+	--publish published=127.0.0.1:443,target=443,protocol=udp \
+	--mount type=bind,source=downloads,target=/var/lib/download,readonly \
+	--rm \
+	ghcr.io/viral32111/website:main
+```
+
+See [`example.conf`](/example.conf) for a virtual-host that is suitable for production deployment.
 
 ## 📜 History
 
-This repository only contains the source code for the *minimalist* design of my website.
+This repository only contains the source code for the *"minimalist"* design of my website.
 
-Previous websites that I operated are not available in this repository. This includes older versions of my personal websites, and all of my community websites.
+Previous websites that I operated were not stored in this repository. This includes older versions of my personal websites, and all of my community websites:
 
 * `viralstudios.phy.sx`
 * `viral32111.phy.sx`
@@ -41,7 +56,7 @@ Previous websites that I operated are not available in this repository. This inc
 * `conspiracyservers.co.uk`
 * `conspiracyservers.com`
 
-The legacy PHP "static site generator" that previously powered this website can be found [further back in this repository](https://github.com/viral32111/website/tree/23918238952a50f092d573686ac3bb003e555bbd).
+The PHP *"static site generator"* that formerly rendered this website can be found [further back in this repository's history](https://github.com/viral32111/website/tree/23918238952a50f092d573686ac3bb003e555bbd).
 
 ## ⚖️ License
 

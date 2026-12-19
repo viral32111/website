@@ -9,5 +9,5 @@ hugo_stats.json
 download/*
 !download/*SUMS
 
-# NGINX
+# Self-signed TLS certificates
 .tls/

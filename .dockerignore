@@ -5,4 +5,4 @@
 !public
 
 # Include NGINX configuration
-!nginx/*.conf
+!nginx/*

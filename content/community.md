@@ -3,7 +3,7 @@ title: "Community"
 description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2026-09-20T17:58:00Z"
+lastmod: "2026-12-19T21:08:00Z"
 
 navigationBar: true
 navigationBarWeight: 7
@@ -19,9 +19,9 @@ Although having said that, we have recently started to host a vanilla Minecraft 
 
 ## ![Comment](/images/icons/comment.png)Platforms
 
-The primary platform for the community is [our Discord](/discord), which was created in late 2016. We have dozens of active members, around 150 current members, and nearly 500 total members.
+The primary platform for the community is [our Discord](/discord), which was created in late 2016. We have roughly a dozen active chatters, and just over a hundred total members.
 
-We also have a [Matrix](/matrix), [TeamSpeak 5](/teamspeak), and [Revolt](/revolt) chat room for those that value their privacy and security. Do note however, these have significantly less members compared to the Discord server.
+We also have a [Matrix](/matrix), [TeamSpeak 5](/teamspeak), and [Revolt](/revolt) as alternatives though these have significantly less activity compared to the Discord server.
 
 If the links above do not work for you, the invite codes for each platform are:
 
