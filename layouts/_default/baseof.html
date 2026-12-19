@@ -155,23 +155,25 @@
 
 			{{ block "footer" . }}{{ end }}
 		</footer>
+
+		<script>
+			document.addEventListener("DOMContentLoaded", () => {
+				const copyrightYear = document.getElementById("copyright-year");
+				if (copyrightYear == null) return;
+
+				const currentYear = new Date().getFullYear();
+				copyrightYear.textContent = currentYear;
+			}, { once: true });
+		</script>
+
+		<!-- Highlight.js for syntax highlighting -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js" integrity="sha384-wjfDDhOPPdjtva8vWBhWeVprSpmxisEu5aYT3q1JyACqXpdKpo3PWZTMVq24MBix" crossorigin="anonymous" defer="true"></script>
+		<!--
+		<script>
+			document.addEventListener("DOMContentLoaded", () => {
+				hljs.highlightAll();
+			}, { once: true });
+		</script>
+		-->
 	</body>
-
-	<script>
-		document.addEventListener("DOMContentLoaded", () => {
-			const copyrightYear = document.getElementById("copyright-year");
-			if (copyrightYear == null) return;
-
-			const currentYear = new Date().getFullYear();
-			copyrightYear.textContent = currentYear;
-		}, { once: true });
-	</script>
-
-	<!-- Highlight.js for syntax highlighting -->
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js" integrity="sha384-wjfDDhOPPdjtva8vWBhWeVprSpmxisEu5aYT3q1JyACqXpdKpo3PWZTMVq24MBix" crossorigin="anonymous" defer="true"></script>
-	<!-- <script>
-		document.addEventListener("DOMContentLoaded", () => {
-			hljs.highlightAll();
-		}, { once: true });
-	</script> -->
 </html>
