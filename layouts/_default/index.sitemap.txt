@@ -1,3 +1,14 @@
 {{- range (sort (where site.Pages "Sitemap.Disable" "!=" true) "Permalink") -}}
 {{ partial "canonical-url.html" . }}
 {{ end -}}
+{{ "/btc.txt" | absURL }}
+{{ "/xmr.txt" | absURL }}
+{{ "/eth.txt" | absURL }}
+{{ "/public.txt" | absURL }}
+{{ "/security.txt" | absURL }}
+{{ "/humans.txt" | absURL }}
+{{ "/robots.txt" | absURL }}
+{{ "/sitemap.txt" | absURL }}
+{{ "/sitemap.xml" | absURL }}
+{{ "/llms.txt" | absURL }}
+{{ "/ads.txt" | absURL }}

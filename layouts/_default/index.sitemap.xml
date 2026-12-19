@@ -8,4 +8,15 @@
 			{{- end }}
 		</url>
 	{{- end }}
+	<url><loc>{{- "/btc.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/xmr.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/eth.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/public.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/security.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/humans.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/robots.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/sitemap.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/sitemap.xml" | absURL -}}</loc></url>
+	<url><loc>{{- "/llms.txt" | absURL -}}</loc></url>
+	<url><loc>{{- "/ads.txt" | absURL -}}</loc></url>
 </urlset>
