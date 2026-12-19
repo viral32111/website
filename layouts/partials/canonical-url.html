@@ -1,7 +1,13 @@
 {{- $url := strings.TrimSuffix ".html" .Permalink -}}
 
+{{- $url = strings.TrimSuffix "/index" $url -}}
+
 {{- if not .IsHome }}
-	{{ $url = strings.TrimSuffix "/" $url }}
-{{ end -}}
+	{{- $url = strings.TrimSuffix "/" $url -}}
+{{- end }}
+
+{{- if eq $url "" }}
+	{{- $url = "/" -}}
+{{- end }}
 
 {{- return $url -}}

@@ -3,7 +3,11 @@
 {{- $path = strings.TrimSuffix "/index" $path -}}
 
 {{- if not .IsHome }}
-	{{- $path = strings.TrimSuffix "/" $path -}}
+    {{- $path = strings.TrimSuffix "/" $path -}}
+{{- end }}
+
+{{- if eq $path "" }}
+	{{- $path = "/" -}}
 {{- end }}
 
 {{- return $path -}}
