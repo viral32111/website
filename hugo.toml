@@ -29,9 +29,12 @@ category = ""
 
 [minify]
 minifyOutput = true
-disableHTML = false
 disableCSS = false
-disableJS = true
+disableHTML = false
+disableJS = false
+disableJSON = false
+disableSVG = false
+disableXML = false
 
 [minify.tdewolff.html]
 keepComments = false
@@ -45,6 +48,11 @@ keepWhitespace = true
 [minify.tdewolff.css]
 version = 0
 precision = 0
+
+[minify.tdewolff.js]
+keepVarNames = false
+precision = 0
+version = 2022
 
 [outputs]
 home = ["html", "sitemap", "robots"]

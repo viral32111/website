@@ -95,37 +95,20 @@
 			( resources.Get "/stylesheets/chromastyles.friendly.light.css" )
 		}}
 		{{ range $style := $styles }}
-			{{ $stylesheet := $style | minify | fingerprint "sha384" }}
-			<link rel="stylesheet" href="{{ $stylesheet.RelPermalink }}" integrity="{{ $stylesheet.Data.Integrity }}" crossorigin="anonymous" type="text/css">
+			{{ $resource := $style | minify | fingerprint "sha384" }}
+			<link rel="stylesheet" href="{{ $resource.RelPermalink }}" integrity="{{ $resource.Data.Integrity }}" crossorigin="anonymous" type="text/css">
 		{{ end }}
 
 		<!-- Highlight.js for syntax highlighting -->
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/default.min.css" integrity="sha384-4Y0nObtF3CbKnh+lpzmAVdAMtQXl+ganWiiv73RcGVdRdfVIya8Cao1C8ZsVRRDz" crossorigin="anonymous">
 
-		<script>
-			document.addEventListener("DOMContentLoaded", () => {
-				const queryParameters = new URLSearchParams(window.location.search);
-
-				const now = new Date();
-				const month = now.getMonth() + 1;
-				const day = now.getDate();
-
-				// Pride Month: June 1st - 30th
-				const isPrideMonth = month === 6;
-
-				// Transgender Day of Visibility: March 31st
-				// Transgender Day of Remembrance: November 20th
-				const isTransDay =
-					(month === 3 && day === 31) ||
-					(month === 11 && day === 20);
-
-				if (queryParameters.has("rainbow") || isPrideMonth) {
-					document.documentElement.classList.add("rainbowify");
-				} else if (queryParameters.has("trans") || isTransDay) {
-					document.documentElement.classList.add("transify");
-				}
-			}, { once: true });
-		</script>
+		{{ $headScripts := slice
+			( resources.Get "/scripts/fun.js" )
+		}}
+		{{ range $headScript := $headScripts }}
+			{{ $resource := $headScript | minify | fingerprint "sha384" }}
+			<script src="{{ $resource.RelPermalink }}" integrity="{{ $resource.Data.Integrity }}" crossorigin="anonymous"></script>
+		{{ end }}
 
 		{{ block "head" . }}{{ end }}
 	</head>
@@ -182,24 +165,15 @@
 			{{ block "footer" . }}{{ end }}
 		</footer>
 
-		<script>
-			document.addEventListener("DOMContentLoaded", () => {
-				const copyrightYear = document.getElementById("copyright-year");
-				if (copyrightYear == null) return;
-
-				const currentYear = new Date().getFullYear();
-				copyrightYear.textContent = currentYear;
-			}, { once: true });
-		</script>
+		{{ $bodyScripts := slice
+			( resources.Get "/scripts/copyright.js" )
+		}}
+		{{ range $bodyScript := $bodyScripts }}
+			{{ $resource := $bodyScript | minify | fingerprint "sha384" }}
+			<script src="{{ $resource.RelPermalink }}" integrity="{{ $resource.Data.Integrity }}" crossorigin="anonymous"></script>
+		{{ end }}
 
 		<!-- Highlight.js for syntax highlighting -->
 		<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js" integrity="sha384-wjfDDhOPPdjtva8vWBhWeVprSpmxisEu5aYT3q1JyACqXpdKpo3PWZTMVq24MBix" crossorigin="anonymous" defer="true"></script>
-		<!--
-		<script>
-			document.addEventListener("DOMContentLoaded", () => {
-				hljs.highlightAll();
-			}, { once: true });
-		</script>
-		-->
 	</body>
 </html>
