@@ -3,14 +3,15 @@ name: CI
 on:
   push:
     paths:
+      - '.github/workflows/ci.yml'
       - 'archetypes/**'
       - 'content/**'
       - 'layouts/**'
       - 'static/**'
+      - 'nginx/**'
       - 'hugo.toml'
       - 'Dockerfile'
-      - 'nginx.conf'
-      - '.github/workflows/ci.yml'
+      - '.dockerignore'
     branches:
       - '**'
     tags:
@@ -22,7 +23,7 @@ env:
   DOCKER_REGISTRY_DOMAIN: ghcr.io
   DOCKER_IMAGE_NAME: website
   WEBSITE_URL: https://viral32111.com
-  HUGO_VERSION: 0.148.2
+  HUGO_VERSION: 0.172.4
 
 jobs:
   build:
@@ -91,12 +92,6 @@ jobs:
           name: ${{ env.ARTIFACT_NAME }}
           path: public
 
-      - name: Setup Docker context directory
-        run: |
-          mkdir --verbose --parents context
-          cp --verbose --archive public context/
-          cp --verbose --archive nginx.conf context/
-
       - name: Create Docker image metadata
         id: metadata
         uses: docker/metadata-action@v6
@@ -118,7 +113,7 @@ jobs:
         with:
           push: ${{ github.event_name != 'pull_request' && !startsWith( github.ref_name, 'dependabot/' ) }}
           file: Dockerfile
-          context: context
+          context: .
           tags: ${{ steps.metadata.outputs.tags }}
           labels: ${{ steps.metadata.outputs.labels }}
           platforms: linux/amd64,linux/arm64
