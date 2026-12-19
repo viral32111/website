@@ -21,6 +21,7 @@ Allow: {{ partial "canonical-path.html" . }}
 User-agent: *
 Allow: /btc.txt
 Allow: /xmr.txt
+Allow: /eth.txt
 Allow: /public.txt
 Allow: /security.txt
 Allow: /humans.txt
