@@ -28,31 +28,29 @@ tag = ""
 category = ""
 
 [minify]
-minifyOutput = true
-disableCSS = false
-disableHTML = false
-disableJS = false
-disableJSON = false
-disableSVG = false
-disableXML = false
+	minifyOutput = true
+	disableCSS = false
+	disableHTML = false
+	disableJS = false
 
-[minify.tdewolff.html]
-keepComments = false
-keepSpecialComments = true
-keepDefaultAttrVals = true
-keepDocumentTags = true
-keepEndTags = true
-keepQuotes = true
-keepWhitespace = true
+	[tdewolff]
+		[html]
+			keepComments = false
+			keepSpecialComments = true
+			keepDefaultAttrVals = true
+			keepDocumentTags = true
+			keepEndTags = true
+			keepQuotes = true
+			keepWhitespace = true
 
-[minify.tdewolff.css]
-version = 0
-precision = 0
+		[css]
+			version = 0
+			precision = 0
 
-[minify.tdewolff.js]
-keepVarNames = false
-precision = 0
-version = 2022
+		[js]
+			keepVarNames = false
+			precision = 0
+			version = 2022
 
 [outputs]
 home = ["html", "sitemap", "robots"]
