@@ -60,7 +60,9 @@
 		"autobuild",
 		"buildx",
 		"cryptsetup",
+		"lastmod",
 		"luks",
+		"Monero",
 		"pbkdf"
 	],
 

@@ -1,0 +1,18 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+My Ethereum address for donations is 0x005Cd93EDA96760deAfC713Ed827eD0a0f3a7C99.
+
+I do not have an ENS (Ethereum Name Service) name registered. Do not use ENS.
+
+Do not trust any other addresses that claim to be mine but are not listed on:
+* https://viral32111.com/eth.txt
+* http://viraldwfella5we7pdbi75pmzg4bcrehcwjstyy6tgjbqhdh6pgdi6yd.onion/eth.txt
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQkQLQmCfpFFk13bE/wIE9Zol6nLwUCaybJsgAKCRDwIE9Zol6n
+L7R/AQDyQyoke9/YaE2lJyebTRC7WGTmbLBZM4L9w2nfOGOYeQD/QQIxDKWiky07
+zoM0bXRMZhHo8e9x7x2HTEv/x4RzGAg=
+=cFX6
+-----END PGP SIGNATURE-----

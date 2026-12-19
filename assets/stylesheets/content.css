@@ -30,6 +30,11 @@ code.language-shell:not(:has(span.line))::before {
 	color: gray;
 }
 
+/* No prompt on continuation lines. Chroma tokenises a trailing backslash plus newline as a single span.se, so it is the last element of the line it continues. */
+code.language-shell span.line:has(> span.cl > span.se:last-child) + span.line > span.cl::before {
+	content: none;
+}
+
 /* Override Highlight.js default styles */
 code.hljs {
 	background: var(--code-background-color);

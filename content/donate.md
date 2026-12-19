@@ -3,7 +3,7 @@ title: "Donate"
 description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2026-09-21T20:31:00Z"
+lastmod: "2026-12-19T18:18:00Z"
 
 navigationBar: true
 navigationBarWeight: 7
@@ -15,7 +15,7 @@ I appreciate all the support I get, so if you wish to spare a bit of money to he
 
 ## ![Coins](/images/icons/coins.png)Cryptocurrency
 
-I accept Monero and Bitcoin, you can find my address [here](/xmr) for Monero, and [here](/btc) for Bitcoin.
+I accept [Monero](/xmr), [Bitcoin](/btc) and [Ethereum](/eth).
 
 ## ![World](/images/icons/world.png)PayPal
 
@@ -27,4 +27,4 @@ PayPal was my previous debit & credit card processor, but since I stopped using 
 
 ## ![Hourglass](/images/icons/hourglass.png)History
 
-There was previously [a table of donations here](https://web.archive.org/web/20210725024550/https://viral32111.com/donate), but it has been removed due to on-going issues. I will try to add it back at some point in the future.
+There was previously [a table of donations here](https://web.archive.org/web/20210725024550/https://viral32111.com/donate), but it has not been restored following the transition from PHP SSR to Hugo SSG. I will try to restore at some point in the future.
