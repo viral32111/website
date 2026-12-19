@@ -3,7 +3,7 @@ title: "LUKS"
 description: "Command reference for Linux disk encryption using cryptsetup."
 
 date: "2026-09-19T11:25:00Z"
-lastmod: "2026-12-19T18:01:00Z"
+lastmod: "2026-12-19T21:44:00Z"
 
 navigationBar: false
 draft: false
@@ -62,7 +62,11 @@ Similarly, ensure that TRIM (`discard`) is disabled on SSDs and avoid defragment
 To add an additional passphrase for unlocking the block device:
 
 ```shell
-cryptsetup luksAddKey --verbose --hash sha512 --pbkdf argon2id --iter-time 2000 --pbkdf-memory 1048576 --verify-passphrase /dev/sdXX
+cryptsetup luksAddKey \
+	--hash sha512 \
+	--pbkdf argon2id --pbkdf-memory 1048576 --pbkdf-parallel 4 --iter-time 5000 \
+	--verbose --verify-passphrase \
+	/dev/sdXX
 ```
 
 To remove an existing passphrase for unlocking the block device (enter the passphrase to be removed when prompted):
