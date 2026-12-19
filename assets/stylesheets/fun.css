@@ -1,0 +1,56 @@
+/* Pride easter egg */
+html.rainbowify :is(h1, h2, h3, h4, h5, h6, p, a) {
+	background-image: linear-gradient(
+		to right,
+		#d32f2f, /* Red */
+		#c65300, /* Orange */
+		#a36b00, /* Golden yellow */
+		#27834a, /* Green */
+		#2b63c6, /* Blue */
+		#7b3fc6, /* Indigo */
+		#a044a5  /* Violet */
+	);
+
+	background-clip: text;
+	-webkit-background-clip: text;
+
+	color: transparent;
+	-webkit-text-fill-color: transparent;
+}
+
+/* Trans pride easter egg */
+html.transify :is(h1, h2, h3, h4, h5, h6, p, a) {
+	background-image: repeating-linear-gradient(
+		to right,
+		#36a2cd 0em 2em,  /* Light blue */
+		#e392ad 2em 4em,  /* Pink */
+		#afafaf 4em 6em,  /* White (darkened) */
+		#e392ad 6em 8em,  /* Pink */
+		#36a2cd 8em 10em  /* Light blue */
+	);
+
+	background-clip: text;
+	-webkit-background-clip: text;
+
+	color: transparent;
+	-webkit-text-fill-color: transparent;
+}
+
+
+/*****************************************************************/
+
+/* Preserve inline code readability */
+html.rainbowify :is(h1, h2, h3, h4, h5, h6, p, a) code, html.transify :is(h1, h2, h3, h4, h5, h6, p, a) code {
+	background-image: none;
+	background-clip: initial;
+	-webkit-background-clip: initial;
+
+	color: #222222;
+	-webkit-text-fill-color: #222222;
+}
+
+/* Keep code-containing links recognisable as links */
+html.rainbowify a code, html.transify a code {
+	color: #1d4ed8;
+	-webkit-text-fill-color: #1d4ed8;
+}
