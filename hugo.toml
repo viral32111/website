@@ -53,7 +53,7 @@ category = ""
 			version = 2022
 
 [outputs]
-home = ["html", "sitemap", "robots"]
+home = ["html", "sitemap", "robots", "sitemapXML"]
 
 [outputFormats.sitemap]
 mediaType = "text/plain"
@@ -63,6 +63,11 @@ isPlainText = true
 [outputFormats.robots]
 mediaType = "text/plain"
 baseName = "robots"
+isPlainText = true
+
+[outputFormats.sitemapXML]
+mediaType = "application/xml"
+baseName = "sitemap"
 isPlainText = true
 
 # https://gohugo.io/quick-reference/syntax-highlighting-styles/

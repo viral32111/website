@@ -1,7 +1,9 @@
 {{- $path := strings.TrimSuffix ".html" .RelPermalink -}}
 
+{{- $path = strings.TrimSuffix "/index" $path -}}
+
 {{- if not .IsHome }}
-	{{ $path = strings.TrimSuffix "/" $path }}
-{{ end -}}
+	{{- $path = strings.TrimSuffix "/" $path -}}
+{{- end }}
 
 {{- return $path -}}
