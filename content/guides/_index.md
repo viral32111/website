@@ -1,9 +1,9 @@
 ---
 title: "Guides"
-description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
+description: "My personal notes & command references for Linux system administration."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2026-09-19T11:25:00Z"
+lastmod: "2026-12-20T11:20:00Z"
 
 navigationBar: true
 navigationBarWeight: 6

@@ -1,9 +1,9 @@
 ---
 title: "Contact"
-description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
+description: "How to contact me, including my PGP public key for encrypted communication."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2026-09-19T17:12:00Z"
+lastmod: "2026-12-20T11:20:00Z"
 
 navigationBar: true
 navigationBarWeight: 8
@@ -20,4 +20,3 @@ If you wish to discuss something community related, then joining [our Discord se
 If you are familiar with PGP then consider encrypting your messages using [my public key](/public.txt) for secure communication. [[Signature](/public.txt.asc)] [[SHA-256](/public.txt.sha256)] [[SHA-512](/public.txt.sha512)]
 
 Remember to send your public key in your initial message so that I may encrypt my replies.
-

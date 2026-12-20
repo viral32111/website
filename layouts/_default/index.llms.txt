@@ -1,0 +1,55 @@
+{{- $home := site.GetPage "/home" -}}
+{{- $published := slice -}}
+{{- range where (where site.Pages "Draft" false) "Params.navigationBarDisabled" "!=" true -}}
+	{{- if and .File (in (slice "page" "section") .Kind) -}}
+		{{- $published = $published | append . -}}
+	{{- end -}}
+{{- end -}}
+{{- $navigation := sort (where $published "Params.navigationBar" true) "Params.navigationBarWeight" -}}
+{{- $guides := sort (where (where $published "Section" "guides") "Kind" "page") "Title" -}}
+{{- $other := slice -}}
+{{- range sort $published "Permalink" -}}
+	{{- if and (not .Params.navigationBar) (ne .Section "guides") -}}
+		{{- $other = $other | append . -}}
+	{{- end -}}
+{{- end -}}
+# {{ site.Title }}
+
+> {{ $home.Description }}
+
+This is the personal website of {{ site.Params.authorName }}, a developer from the United Kingdom. It covers server infrastructure and administration, networking, software development, security and cryptography, and hardware.
+
+- Author: {{ site.Params.authorName }}
+- Contact: {{ site.Params.authorEmailAddress }} (OpenPGP key below)
+- Language: English (UK)
+- Code licence: GNU AGPL v3 (https://github.com/viral32111/website); page content is all rights reserved unless stated otherwise
+- No advertising, no analytics, and no JavaScript required
+
+Guides are personal command references. Verify commands against your own system before using them, especially destructive ones.
+
+## Pages
+{{ range $navigation }}
+- [{{ .Title }}]({{ partial "canonical-url.html" . }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
+{{- with $guides }}
+
+## Guides
+{{ range . }}
+- [{{ .Title }}]({{ partial "canonical-url.html" . }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
+{{- end }}
+{{- with $other }}
+
+## Security & Legal
+{{ range . }}
+- [{{ .Title }}]({{ partial "canonical-url.html" . }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
+{{- end }}
+
+## Files
+
+- [OpenPGP public key]({{ "/public.txt" | absURL }}): Key for encrypting messages to {{ site.Params.authorEmailAddress }}
+- [security.txt]({{ "/security.txt" | absURL }}): Signed security contact information
+- [humans.txt]({{ "/humans.txt" | absURL }}): Site history and contributors
+- [sitemap.xml]({{ "/sitemap.xml" | absURL }}): Every published page
+- [Downloads API]({{ "/download/" | absURL }}): JSON listing of downloadable files, such as community Minecraft worlds

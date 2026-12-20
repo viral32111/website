@@ -1,9 +1,9 @@
 ---
 title: "Projects"
-description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
+description: "Showcase of my open-source projects, including Garry's Mod addons, social media bots, and Minecraft mods."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2026-09-14T20:56:00Z"
+lastmod: "2026-12-20T11:20:00Z"
 
 navigationBar: true
 navigationBarWeight: 3

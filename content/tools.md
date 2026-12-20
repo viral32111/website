@@ -1,6 +1,8 @@
 ---
 title: "Tools"
-description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
+description: "A collection of useful tools. Page under development."
+
+lastmod: "2026-12-20T11:20:00Z"
 
 navigationBar: true
 navigationBarWeight: 4

@@ -1,9 +1,9 @@
 ---
 title: "Donate"
-description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
+description: "Ways to support me financially. I accept Monero, Bitcoin and Ethereum."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2026-12-19T18:18:00Z"
+lastmod: "2026-12-20T11:20:00Z"
 
 navigationBar: true
 navigationBarWeight: 7

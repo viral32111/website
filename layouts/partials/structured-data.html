@@ -1,0 +1,60 @@
+{{- $sd := resources.Get "structured-data.json" | transform.Unmarshal -}}
+{{- $personRef := dict "@id" (index $sd.person "@id") -}}
+{{- $websiteRef := dict "@id" (index $sd.website "@id") -}}
+{{- $url := partial "canonical-url.html" . -}}
+{{- $path := partial "canonical-path.html" . -}}
+{{- $isGuide := and (eq .Section "guides") (eq .Kind "page") -}}
+
+{{- $type := "WebPage" -}}
+{{- if eq $path "/about" -}}
+	{{- $type = "ProfilePage" -}}
+{{- else if eq $path "/projects" -}}
+	{{- $type = "CollectionPage" -}}
+{{- else if $isGuide -}}
+	{{- $type = "TechArticle" -}}
+{{- end -}}
+
+{{- $page := dict
+	"@type" $type
+	"@id" (printf "%s#webpage" $url)
+	"url" $url
+	"name" .Title
+	"inLanguage" "en-GB"
+	"isPartOf" $websiteRef
+-}}
+{{- with .Description -}}
+	{{- $page = merge $page (dict "description" .) -}}
+{{- end -}}
+
+{{- /* Google's ProfilePage guidance uses dateCreated; other page types use datePublished. */ -}}
+{{- $created := cond (eq $type "ProfilePage") "dateCreated" "datePublished" -}}
+{{- if not .Date.IsZero -}}
+	{{- $page = merge $page (dict $created (.Date.UTC.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+{{- if not .Lastmod.IsZero -}}
+	{{- $page = merge $page (dict "dateModified" (.Lastmod.UTC.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+
+{{- if eq $type "ProfilePage" -}}
+	{{- $page = merge $page (dict "mainEntity" $personRef) -}}
+{{- else -}}
+	{{- $page = merge $page (dict "author" $personRef) -}}
+{{- end -}}
+
+{{- if $isGuide -}}
+	{{- $page = merge $page (dict "headline" .Title "publisher" $personRef) -}}
+{{- end -}}
+
+{{- $graph := slice $sd.person $sd.website -}}
+
+{{- if eq $type "CollectionPage" -}}
+	{{- $page = merge $page (dict "hasPart" $sd.projects) -}}
+{{- end -}}
+
+{{- if eq $path "/community" -}}
+	{{- $page = merge $page (dict "about" (dict "@id" (index $sd.community "@id"))) -}}
+	{{- $graph = $graph | append $sd.community -}}
+{{- end -}}
+
+{{- $graph = $graph | append $page -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

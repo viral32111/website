@@ -1,0 +1,266 @@
+{
+	"community": {
+		"@id": "https://viral32111.com/community#organization",
+		"@type": "Organization",
+		"founder": {
+			"@id": "https://viral32111.com/#person"
+		},
+		"foundingDate": "2016",
+		"name": "Conspiracy Servers",
+		"sameAs": [
+			"https://steamcommunity.com/groups/conspiracyservers"
+		],
+		"url": "https://viral32111.com/community"
+	},
+	"person": {
+		"@id": "https://viral32111.com/#person",
+		"@type": "Person",
+		"description": "I am a developer from the United Kingdom with extensive experience in a wide array of programming languages and technologies. I am passionate about server-side infrastructure, network administration, and a myriad of programming paradigms. I enjoy working on personal projects and exploring the ever-growing technology industry.",
+		"email": "contact@viral32111.com",
+		"homeLocation": {
+			"@type": "Country",
+			"name": "United Kingdom"
+		},
+		"identifier": {
+			"@type": "PropertyValue",
+			"propertyID": "OpenPGP fingerprint",
+			"url": "https://viral32111.com/public.txt",
+			"value": "2440B42609FA45164D776C4FF0204F59A25EA72F"
+		},
+		"image": {
+			"@id": "https://viral32111.com/#avatar",
+			"@type": "ImageObject",
+			"caption": "viral32111's avatar",
+			"contentUrl": "https://viral32111.com/images/avatar/embed.webp",
+			"encodingFormat": "image/webp",
+			"height": 448,
+			"url": "https://viral32111.com/images/avatar/embed.webp",
+			"width": 448
+		},
+		"jobTitle": "Developer",
+		"knowsAbout": [
+			"Server-side infrastructure",
+			"Network administration",
+			"Linux system administration",
+			"Windows Server administration",
+			"Virtualisation",
+			"Containerisation",
+			"Cloud computing",
+			"Web servers",
+			"Authoritative DNS",
+			"Email server administration",
+			"Site-to-site VPNs",
+			"System monitoring",
+			"Information security",
+			"Cryptography",
+			"Disk encryption",
+			"Computer hardware",
+			"Embedded systems",
+			"Desktop application development",
+			"Android application development",
+			"Web development",
+			"Game development",
+			"Game modding",
+			{
+				"@type": "ComputerLanguage",
+				"name": "C#"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "TypeScript"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "JavaScript"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "PHP"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "Python"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "Go"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "Java"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "Kotlin"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "C++"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "C"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "Lua"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "Bash"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "PowerShell"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "HTML"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "CSS"
+			},
+			{
+				"@type": "ComputerLanguage",
+				"name": "SQL"
+			}
+		],
+		"knowsLanguage": {
+			"@type": "Language",
+			"alternateName": "en",
+			"name": "English"
+		},
+		"mainEntityOfPage": "https://viral32111.com/about",
+		"name": "viral32111",
+		"nationality": {
+			"@type": "Country",
+			"name": "United Kingdom"
+		},
+		"sameAs": [
+			"https://github.com/viral32111",
+			"https://steamcommunity.com/profiles/76561198168833275",
+			"https://www.youtube.com/channel/UCgnd0UhrusfKlz1VJWmjEFQ",
+			"https://www.twitch.tv/viral32111",
+			"https://www.reddit.com/user/viral32111",
+			"https://x.com/viral32111",
+			"https://www.instagram.com/viral32111/",
+			"https://www.threads.net/@viral32111",
+			"https://mastodon.online/@viral32111",
+			"https://www.deviantart.com/viral32111",
+			"https://namemc.com/profile/a51dccb5-7ffa-426b-833b-1a9ce3a31446",
+			"https://myanimelist.net/profile/viral32111",
+			"https://www.gmodstore.com/users/76561198168833275"
+		],
+		"skills": [
+			"Programming",
+			"Server administration",
+			"Network management",
+			"Computer repair",
+			"Computer building",
+			"Hardware selection"
+		],
+		"url": "https://viral32111.com"
+	},
+	"projects": [
+		{
+			"@type": "SoftwareApplication",
+			"about": {
+				"@id": "https://viral32111.com/projects#garrysmod"
+			},
+			"applicationCategory": "Game modification",
+			"author": {
+				"@id": "https://viral32111.com/#person"
+			},
+			"name": "Car Keys",
+			"url": "https://steamcommunity.com/sharedfiles/filedetails/?id=864523561"
+		},
+		{
+			"@type": "SoftwareApplication",
+			"about": {
+				"@id": "https://viral32111.com/projects#garrysmod"
+			},
+			"applicationCategory": "Game modification",
+			"author": {
+				"@id": "https://viral32111.com/#person"
+			},
+			"name": "Viral's Scoreboard",
+			"url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1154615469"
+		},
+		{
+			"@type": "SoftwareApplication",
+			"about": {
+				"@id": "https://viral32111.com/projects#garrysmod",
+				"@type": "VideoGame",
+				"name": "Garry's Mod",
+				"url": "https://store.steampowered.com/app/4000/Garrys_Mod/"
+			},
+			"applicationCategory": "Game modification",
+			"author": {
+				"@id": "https://viral32111.com/#person"
+			},
+			"name": "Black Hole Cache",
+			"url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1300331014"
+		},
+		{
+			"@type": "SoftwareSourceCode",
+			"author": {
+				"@id": "https://viral32111.com/#person"
+			},
+			"codeRepository": "https://github.com/viral32111/website",
+			"description": "Source code for viral32111's website.",
+			"license": "https://www.gnu.org/licenses/agpl-3.0.html",
+			"name": "website"
+		},
+		{
+			"@type": "SoftwareSourceCode",
+			"author": {
+				"@id": "https://viral32111.com/#person"
+			},
+			"codeRepository": "https://github.com/viral32111/discordbot",
+			"description": "Community Discord bot.",
+			"license": "https://www.gnu.org/licenses/agpl-3.0.html",
+			"name": "discordbot",
+			"programmingLanguage": "TypeScript"
+		},
+		{
+			"@type": "SoftwareSourceCode",
+			"author": {
+				"@id": "https://viral32111.com/#person"
+			},
+			"codeRepository": "https://github.com/viral32111/DiscordRelay",
+			"description": "Minecraft mod that relays chat to and from Discord.",
+			"license": "https://www.gnu.org/licenses/agpl-3.0.html",
+			"name": "DiscordRelay",
+			"programmingLanguage": "Kotlin"
+		},
+		{
+			"@type": "SoftwareSourceCode",
+			"author": {
+				"@id": "https://viral32111.com/#person"
+			},
+			"codeRepository": "https://github.com/viral32111/TwitchBot",
+			"description": "Twitch chat bot.",
+			"license": "https://www.gnu.org/licenses/agpl-3.0.html",
+			"name": "TwitchBot",
+			"programmingLanguage": "C#"
+		}
+	],
+	"website": {
+		"@id": "https://viral32111.com/#website",
+		"@type": "WebSite",
+		"author": {
+			"@id": "https://viral32111.com/#person"
+		},
+		"copyrightHolder": {
+			"@id": "https://viral32111.com/#person"
+		},
+		"copyrightYear": 2016,
+		"inLanguage": "en-GB",
+		"name": "viral32111's website",
+		"publisher": {
+			"@id": "https://viral32111.com/#person"
+		},
+		"url": "https://viral32111.com"
+	}
+}

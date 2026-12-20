@@ -1,9 +1,9 @@
 ---
 title: "Blog"
-description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
+description: "My blog posts. Page under development."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2023-06-20T12:00:00Z"
+lastmod: "2026-12-20T11:20:00Z"
 
 navigationBar: true
 navigationBarWeight: 5

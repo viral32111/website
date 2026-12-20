@@ -1,9 +1,9 @@
 ---
 title: "Community"
-description: "I am a programmer and developer from the United Kingdom with many years of experience in popular programming languages."
+description: "The small & relaxed community I founded in 2016. Where to find it, and downloads of our old Minecraft worlds."
 
 date: "2023-06-20T09:00:00Z"
-lastmod: "2026-12-19T21:08:00Z"
+lastmod: "2026-12-20T11:20:00Z"
 
 navigationBar: true
 navigationBarWeight: 7
