@@ -36,7 +36,7 @@
 		<meta name="og:image:alt" content="viral32111's avatar">
 		<meta name="og:locale" content="{{ .Site.LanguageCode }}">
 
-		<meta name="robots" content="noarchive, noimageindex">
+		<meta name="robots" content="index, follow, snippet, noarchive, noimageindex">
 		<meta name="msvalidate.01" content="53069EE4EE24BB1092C68717474C38A6" />
 
 		<script type="application/ld+json">
@@ -118,18 +118,18 @@
 			<h1><img src="{{ $avatarImage.RelPermalink }}" alt="viral32111's avatar" width="29" height="29" />{{ .Site.Title }}</h1>
 
 			<nav>
-				{{ $currentPage := . }}
-				{{ range sort ( where .Site.Pages "Params.navigationBar" true ) "Params.navigationBarWeight" }}
-					{{ if .Params.navigationBarDisabled }}
+				{{- $currentPage := . -}}
+				{{- range sort ( where .Site.Pages "Params.navigationBar" true ) "Params.navigationBarWeight" -}}
+					{{- if .Params.navigationBarDisabled -}}
 						<a>{{ .Title }}</a>
-					{{ else }}
-						{{ if eq .RelPermalink $currentPage.RelPermalink }}
+					{{- else }}
+						{{- if eq .RelPermalink $currentPage.RelPermalink -}}
 							<a href="{{ partial "canonical-path.html" . }}" class="current">{{ .Title }}</a>
-						{{ else }}
+						{{- else -}}
 							<a href="{{ partial "canonical-path.html" . }}">{{ .Title }}</a>
-						{{ end }}
-					{{ end }}
-				{{ end }}
+						{{- end -}}
+					{{- end -}}
+				{{- end -}}
 			</nav>
 		</header>
 
@@ -149,18 +149,21 @@
 
 			<!-- [Disable CSS] [Dark Theme] -->
 
-			<p>
-				Copyright &copy; 2016 - <span id="copyright-year">{{ now.Format "2006" }}</span> {{ .Site.Params.authorName }}. All rights reserved unless stated otherwise.<br>
-				The <a class="no-brackets" href="https://github.com/viral32111/website">code</a> is licensed under the <a class="no-brackets" href="https://www.gnu.org/licenses/agpl-3.0.en.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License Version 3</a>.
-			</p>
+			<p>Copyright &copy; 2016 - <span id="copyright-year">{{ now.Format "2006" }}</span> {{ .Site.Params.authorName }}. All rights reserved unless stated otherwise.</p>
 
-			<p>
-				<a>Terms of Service</a>
-				<a href="/legal/privacy-policy">Privacy Policy</a>
-				<a href="/legal/cookie-policy">Cookie Policy</a>
-				<a href="/legal/third-party-notices">Third-Party Notices</a>
+			<p>The <a class="no-brackets" href="https://github.com/viral32111/website">code</a> is licensed under the <a class="no-brackets" href="https://www.gnu.org/licenses/agpl-3.0.en.html" target="_blank" rel="noopener noreferrer">GNU Affero General Public License Version 3</a>.</p>
+
+			<nav>
+				{{- range sort (where .Site.Pages "Params.footerNavigation" true) "Params.footerNavigationWeight" -}}
+					{{- if .Params.footerNavigationDisabled -}}
+						<a>{{ .Title }}</a>
+					{{- else -}}
+						<a href="{{ partial "canonical-path.html" . }}">{{ .Title }}</a>
+					{{- end -}}
+				{{- end -}}
+
 				<a href="/sitemap.txt">Site Map</a>
-			</p>
+			</nav>
 
 			{{ block "footer" . }}{{ end }}
 		</footer>

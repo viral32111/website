@@ -33,24 +33,23 @@ category = ""
 	disableHTML = false
 	disableJS = false
 
-	[tdewolff]
-		[html]
-			keepComments = false
-			keepSpecialComments = true
-			keepDefaultAttrVals = true
-			keepDocumentTags = true
-			keepEndTags = true
-			keepQuotes = true
-			keepWhitespace = true
+[minify.tdewolff.html]
+	keepComments = false
+	keepSpecialComments = true
+	keepDefaultAttrVals = true
+	keepDocumentTags = true
+	keepEndTags = true
+	keepQuotes = true
+	keepWhitespace = false
 
-		[css]
-			version = 0
-			precision = 0
+[minify.tdewolff.css]
+	precision = 0
+	version = 0
 
-		[js]
-			keepVarNames = false
-			precision = 0
-			version = 2022
+[minify.tdewolff.js]
+	keepVarNames = false
+	precision = 0
+	version = 2022
 
 [outputs]
 home = ["html", "sitemap", "robots", "sitemapXML"]

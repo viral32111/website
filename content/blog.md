@@ -12,6 +12,4 @@ navigationBarDisabled: true
 draft: false
 ---
 
-# Blog
-
-This page is under development, come back another time!
+This page is still being written, come back another time!

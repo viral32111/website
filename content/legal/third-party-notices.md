@@ -4,6 +4,11 @@ description: "Acknowledgement of other people's work."
 
 date: "2023-07-14T22:01:18Z"
 lastmod: "2026-12-19T20:07:00Z"
+
+footerNavigation: true
+footerNavigationWeight: 40
+
+draft: false
 ---
 
 The [*"Silk Icons"* iconography](/images/icons/) was made by Mark James and can be found on [the FamFamFam website](https://web.archive.org/web/20221231083941/http://www.famfamfam.com/lab/icons/silk/). It is available for public use under [CC BY 2.5](http://creativecommons.org/licenses/by/2.5/). If it feels familiar to you, that's because its the icon library from Garry's Mod :)

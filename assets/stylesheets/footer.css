@@ -22,6 +22,9 @@ footer p { margin: 3px 0px 3px 0px; }
 footer :first-child { margin-top: 0px; }
 footer :last-child { margin-bottom: 0px; }
 
+/* Spacing between links */
+footer nav { display: flex; flex-direction: row; column-gap: 4px; }
+
 /* Brackets around links */
-footer p a:not( .no-brackets )::before { content: "["; }
-footer p a:not( .no-brackets )::after { content: "]"; }
+footer nav a:not( .no-brackets )::before { content: "["; }
+footer nav a:not( .no-brackets )::after { content: "]"; }

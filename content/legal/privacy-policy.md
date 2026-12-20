@@ -3,6 +3,11 @@ title: "Privacy Policy"
 description: "Disclaimer about visitor privacy."
 
 lastmod: "2026-09-14T20:59:00Z"
+
+footerNavigation: true
+footerNavigationWeight: 20
+
+draft: false
 ---
 
 ## What data is collected?

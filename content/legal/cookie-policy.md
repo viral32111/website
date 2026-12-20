@@ -3,6 +3,11 @@ title: "Cookie Policy"
 description: "Disclaimer about the use of cookies."
 
 lastmod: "2023-07-14T22:05:20Z"
+
+footerNavigation: true
+footerNavigationWeight: 30
+
+draft: false
 ---
 
 This website does not utilise cookies.
